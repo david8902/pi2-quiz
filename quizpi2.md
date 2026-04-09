@@ -1,56 +1,61 @@
-Test práctico: Ciclo de desarrollo de un producto usando Scrum
-Ingenieros encargados de la produccion: Juan David Rincon Cediel y Andres Santiago Ayala Mantilla
+# Test práctico: Ciclo de desarrollo de un producto usando Scrum
 
-1. Introducción
-Para este caso práctico se desarrolló una solución para la tienda PixelPets, la cual necesita una vitrina digital atractiva y funcional para que sus clientes puedan encontrar mascotas de manera rápida y organizada. Actualmente, el problema principal es que mostrar todas las mascotas en una lista desordenada genera confusión y dificulta la búsqueda de la mascota ideal. Según el caso planteado, la aplicación debe permitir buscar por nombre, filtrar por especie o rareza y ordenar por precio, garantizando una experiencia fluida para el usuario.
+**Ingenieros encargados de la producción:** Juan David Rincon Cediel y Andres Santiago Ayala Mantilla
 
-El desarrollo del producto se abordó usando el marco de trabajo Scrum, cubriendo todo el ciclo del proyecto desde la planificación hasta la entrega final, tal como lo exige el enunciado. Además, se asumió que cada hora equivale a un día de trabajo, que el equipo está conformado por dos personas y que todos los artefactos debían ser documentados en el mismo archivo.
+## 1. Introducción
 
-2.Comprension del problema a desarrollar:
+Para este caso práctico se desarrolló una solución para la tienda **PixelPets**, la cual necesita una vitrina digital atractiva y funcional para que sus clientes puedan encontrar mascotas de manera rápida y organizada. Actualmente, el problema principal es que mostrar todas las mascotas en una lista desordenada genera confusión y dificulta la búsqueda de la mascota ideal. Según el caso planteado, la aplicación debe permitir buscar por nombre, filtrar por especie o rareza y ordenar por precio, garantizando una experiencia fluida para el usuario.
 
-La tienda Pixelpets ocupa una aplicacion funcional que permita visualizar mascotas en termino digital con los siguientes parametros de informacion:
+El desarrollo del producto se abordó usando el marco de trabajo **Scrum**, cubriendo todo el ciclo del proyecto desde la planificación hasta la entrega final, tal como lo exige el enunciado. Además, se asumió que cada hora equivale a un día de trabajo, que el equipo está conformado por dos personas y que todos los artefactos debían ser documentados en el mismo archivo.
 
-*ID
-*Nombre
-*Especie
-*Nivel de rareza
-*Precio
-*Estado de salud
+## 2. Comprensión del problema a desarrollar
 
-Por otro lado el sistema debe permitir:
-* Buscar mascotas por el nombre
-* Filtrar por tipo de especie
-* Filtro de rareza
-* ordenar por precio ascendente o descendente
-* Presentar una buena cadena de informacion de forma agil y clara
+La tienda **PixelPets** ocupa una aplicación funcional que permita visualizar mascotas en término digital con los siguientes parámetros de información:
 
-Problema identificado
-El problema del negocio consiste en que se nos brinda una lista desordenada la cual afecta una experiencia comoda para el cliente, ya que se lee hace complicado encontrar exactamente lo que busca. Esto reduce que el sistema sea menos eficiente y puede afectar que los clientes tengan intenciones de compra
+- ID
+- Nombre
+- Especie
+- Nivel de rareza
+- Precio
+- Estado de salud
 
-Objetivo del producto:
-Construir una vitrina digital la cual permita que los clientes de la compañia PIXELPETS puedan encontrar mascotas de manera eficiente , visual y organizada mediante busqueda de filtros y ordenamiento
+Por otro lado, el sistema debe permitir:
 
-3. Justificación de la tecnología elegida
+- buscar mascotas por el nombre
+- filtrar por tipo de especie
+- filtrar por rareza
+- ordenar por precio ascendente o descendente
+- presentar una buena cadena de información de forma ágil y clara
 
-Para este caso practico se eligio desarrollar el producto por medio de HTML, CSS Y JavaScript debido a que
+### Problema identificado
 
-* Es una tecnología adecuada para construir una interfaz web rápida y funcional
-* Permite desarrollar en poco tiempo un prototipo usable
-* Es ideal para una prueba en clase con tiempo limitado
-*Facilita implementar búsqueda, filtros y ordenamiento sin depender de herramientas complejas
-* El equipo puede demostrar suficiencia técnica en desarrollo frontend de forma clara
+El problema del negocio consiste en que se nos brinda una lista desordenada, la cual afecta una experiencia cómoda para el cliente, ya que se le hace complicado encontrar exactamente lo que busca. Esto reduce que el sistema sea menos eficiente y puede afectar que los clientes tengan intenciones de compra.
+
+### Objetivo del producto
+
+Construir una vitrina digital la cual permita que los clientes de la compañía **PixelPets** puedan encontrar mascotas de manera eficiente, visual y organizada mediante búsqueda, filtros y ordenamiento.
+
+## 3. Justificación de la tecnología elegida
+
+Para este caso práctico se eligió desarrollar el producto por medio de **HTML, CSS y JavaScript** debido a que:
+
+- es una tecnología adecuada para construir una interfaz web rápida y funcional
+- permite desarrollar en poco tiempo un prototipo usable
+- es ideal para una prueba en clase con tiempo limitado
+- facilita implementar búsqueda, filtros y ordenamiento sin depender de herramientas complejas
+- el equipo puede demostrar suficiencia técnica en desarrollo frontend de forma clara
 
 También se decidió usar una estructura simple basada en:
 
-index.html
-style.css
-main.js
+- `index.html`
+- `style.css`
+- `main.js`
 
 Esta decisión se justifica porque el caso no exige autenticación, base de datos ni backend, sino una solución funcional centrada en la visualización y manipulación de datos en pantalla. Desde ingeniería de software, se escogió la solución más simple que satisface el requerimiento, reduciendo complejidad innecesaria.
 
-4. Marco de trabajo Scrum aplicado
+## 4. Marco de trabajo Scrum aplicado
 
- Elegimos Scrum debido a que nos permite organizar el trabajo en interaciones cortas, priorizar funcionalidades del sistema y mostrar un incremento del trabajo final con el tiempo disponible
+Elegimos **Scrum** debido a que nos permite organizar el trabajo en iteraciones cortas, priorizar funcionalidades del sistema y mostrar un incremento del trabajo final con el tiempo disponible.
 
 4.1 Roles Scrum
 
